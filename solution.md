@@ -43,7 +43,7 @@ So basically for this I am thinking of using a **Hierarchical Multi-Agent System
 ### Architecture Diagram
 
 ```mermaid
-graph TD
+graph LR
     User[User / Scheduler] --> Orchestrator[Orchestrator Agent]
     
     %% Workflow A
